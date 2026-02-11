@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Rocket Run</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: radial-gradient(circle at 20% 20%, #1b2950, #050814 60%, #02030a);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+          "Segoe UI", sans-serif;
+        color: #f5f7ff;
+      }
+
+      #game-root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+
+      #gameCanvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      #hud {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 16px 20px;
+      }
+
+      #hud-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+        font-size: 14px;
+        text-shadow: 0 0 8px rgba(0, 0, 0, 0.75);
+      }
+
+      #score {
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      #speed {
+        opacity: 0.9;
+      }
+
+      .pill {
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: linear-gradient(
+          135deg,
+          rgba(48, 255, 160, 0.2),
+          rgba(0, 200, 255, 0.08)
+        );
+        border: 1px solid rgba(115, 255, 196, 0.35);
+        backdrop-filter: blur(10px);
+      }
+
+      @media (max-width: 600px) {
+        #hud {
+          padding: 10px 12px;
+        }
+        #score {
+          font-size: 13px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="game-root">
+      <canvas id="gameCanvas"></canvas>
+      <div id="hud">
+        <div id="hud-top">
+          <div id="score" class="pill">Score: 0</div>
+          <div id="speed" class="pill">Cruising speed</div>
+        </div>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
+

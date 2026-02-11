@@ -1,0 +1,14 @@
+{
+  "name": "rocket-run",
+  "version": "1.0.0",
+  "description": "Tiny rocket dodging goofy obstacles and collecting neon-green cubes in a progressively faster HTML5 canvas game.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.3"
+  }
+}
+
